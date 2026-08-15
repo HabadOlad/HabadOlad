@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 ## 🔭 I'm currently working on: 
 - [Help me stop snoring](https://ishabadsnoring.com/)
 - [My website!](https://habadolad.com/)
-- Interactive Fiction......Anyone remember the Leather Goddesses of Phobos?......THE EERIE ESTATE
+- Interactive Fiction......Anyone remember the Leather Goddesses of Phobos?......[THE EERIE ESTATE](https://github.com/HabadOlad/TheEerieEstate)
 
 
 ## 🌱 I’m having fun with:
